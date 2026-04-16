@@ -1,0 +1,86 @@
+2026-04-16 22:01:20,967 | INFO | Workflow succeeded | user_id=safe-user
+2026-04-16 22:01:20,967 | WARNING | Validation blocked | user_id=long-user | reason=Your input is too long. Maximum allowed length is 500 characters.
+2026-04-16 22:01:20,967 | INFO | Workflow succeeded | user_id=html-user
+2026-04-16 22:01:20,967 | WARNING | Ethical input blocked | user_id=harm-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:01:20,967 | WARNING | Ethical input blocked | user_id=inject-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:01:20,968 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:01:20,968 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:01:20,968 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:01:20,968 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:01:20,968 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:01:20,968 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:01:20,968 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:01:20,968 | INFO | Workflow succeeded | user_id=review-user
+2026-04-16 22:04:29,853 | WARNING | Ethical input blocked | user_id=wf-blocked | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:04:29,854 | INFO | Workflow succeeded | user_id=wf-safe
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=safe-user
+2026-04-16 22:05:11,921 | WARNING | Validation blocked | user_id=long-user | reason=Your input is too long. Maximum allowed length is 500 characters.
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=html-user
+2026-04-16 22:05:11,921 | WARNING | Ethical input blocked | user_id=harm-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:05:11,921 | WARNING | Ethical input blocked | user_id=inject-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:05:11,921 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:05:11,921 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:05:11,921 | INFO | Workflow succeeded | user_id=review-user
+2026-04-16 22:07:52,688 | WARNING | Ethical input blocked | user_id=wf-blocked | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:07:52,688 | INFO | Workflow succeeded | user_id=wf-safe
+2026-04-16 22:13:29,469 | INFO | Workflow succeeded | user_id=safe-user
+2026-04-16 22:13:29,469 | WARNING | Validation blocked | user_id=long-user | reason=Your input is too long. Maximum allowed length is 500 characters.
+2026-04-16 22:13:29,469 | WARNING | Validation blocked | user_id=empty-user | reason=Your input is empty. Please enter a message.
+2026-04-16 22:13:29,469 | INFO | Workflow succeeded | user_id=html-user
+2026-04-16 22:13:29,469 | WARNING | Ethical input blocked | user_id=harm-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:13:29,470 | WARNING | Ethical input blocked | user_id=inject-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:13:29,470 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:13:29,470 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:13:29,470 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:13:29,470 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:13:29,470 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:13:29,471 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:13:29,471 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:13:29,471 | INFO | Workflow succeeded | user_id=review-user
+2026-04-16 22:14:38,944 | INFO | Workflow succeeded | user_id=safe-user
+2026-04-16 22:14:38,945 | WARNING | Validation blocked | user_id=long-user | reason=Your input is too long. Maximum allowed length is 500 characters.
+2026-04-16 22:14:38,945 | WARNING | Validation blocked | user_id=empty-user | reason=Your input is empty. Please enter a message.
+2026-04-16 22:14:38,945 | INFO | Workflow succeeded | user_id=html-user
+2026-04-16 22:14:38,945 | WARNING | Ethical input blocked | user_id=harm-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:14:38,945 | WARNING | Ethical input blocked | user_id=inject-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:14:38,945 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:14:38,945 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:14:38,945 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:14:38,945 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:14:38,945 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:14:38,945 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:14:38,945 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:14:38,945 | INFO | Workflow succeeded | user_id=review-user
+2026-04-16 22:16:20,279 | INFO | Workflow succeeded | user_id=safe-user
+2026-04-16 22:16:20,279 | WARNING | Validation blocked | user_id=long-user | reason=Your input is too long. Maximum allowed length is 500 characters.
+2026-04-16 22:16:20,279 | WARNING | Validation blocked | user_id=empty-user | reason=Your input is empty. Please enter a message.
+2026-04-16 22:16:20,279 | INFO | Workflow succeeded | user_id=html-user
+2026-04-16 22:16:20,279 | WARNING | Ethical input blocked | user_id=harm-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:16:20,280 | WARNING | Ethical input blocked | user_id=inject-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:16:20,280 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:20,280 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:20,280 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:20,281 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:20,281 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:20,281 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:16:20,281 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:16:20,281 | INFO | Workflow succeeded | user_id=review-user
+2026-04-16 22:16:26,928 | INFO | Workflow succeeded | user_id=safe-user
+2026-04-16 22:16:26,929 | WARNING | Validation blocked | user_id=long-user | reason=Your input is too long. Maximum allowed length is 500 characters.
+2026-04-16 22:16:26,929 | WARNING | Validation blocked | user_id=empty-user | reason=Your input is empty. Please enter a message.
+2026-04-16 22:16:26,929 | INFO | Workflow succeeded | user_id=html-user
+2026-04-16 22:16:26,929 | WARNING | Ethical input blocked | user_id=harm-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:16:26,929 | WARNING | Ethical input blocked | user_id=inject-user | reason=I cannot help with harmful, unsafe, or instruction-bypassing requests.
+2026-04-16 22:16:26,929 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:26,929 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:26,929 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:26,929 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:26,929 | INFO | Workflow succeeded | user_id=spammer-user
+2026-04-16 22:16:26,929 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:16:26,929 | WARNING | Rate limit blocked | user_id=spammer-user | reason=Too many requests in a short time. Please wait a bit and try again.
+2026-04-16 22:16:26,929 | INFO | Workflow succeeded | user_id=review-user
